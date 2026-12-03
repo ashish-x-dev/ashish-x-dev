@@ -7,7 +7,8 @@
 <br/>
 
 <!-- ANIMATED PHOTO: assets/photo-frame.svg (see assets/make-photo-frame.sh) -->
-<img src="assets/photo-frame.svg" width="260" alt="Ashish Chaudhary" />
+<img width="300" height="300" alt="Glossy Crowned Sky Avatar" src="https://github.com/user-attachments/assets/cc027914-94ef-48f4-9520-cc30ba22a139" />
+
 
 <br/>
 
