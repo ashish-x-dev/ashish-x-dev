@@ -1,85 +1,71 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:06B6D4&height=200&section=header&text=Ashish%20Chaudhary&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer&descAlignY=60&descSize=18&animation=fadeIn" />
+<img src="./assets/hero-3d.svg" width="100%" alt="Ashish Chaudhary, Software Developer: animated 3D banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Frontend+%26+Full-Stack+Developer;React+%7C+Next.js+%7C+Vue.js+%7C+Angular+%7C+TypeScript;Building+Modern+Web+Experiences;Turning+Ideas+Into+Digital+Products" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Frontend+%26+Full-Stack+Developer+%E2%9A%A1;React+%7C+Next.js+%7C+Vue.js+%7C+Angular+%7C+TypeScript;Node.js+%7C+Express+%7C+PHP%2FLaravel+%7C+REST+APIs;Animations+%2B+3D+on+the+Web+%F0%9F%8E%A8;Turning+Ideas+Into+Digital+Products+%F0%9F%9A%80" alt="Typing intro" />
 
-<br/>
-
-<!-- ANIMATED PHOTO: assets/photo-frame.svg (see assets/make-photo-frame.sh) -->
-<img width="300" height="300" alt="Glossy Crowned Sky Avatar" src="https://github.com/user-attachments/assets/cc027914-94ef-48f4-9520-cc30ba22a139" />
-
+<img src="./assets/avatar-3d.svg" width="300" alt="Ashish Chaudhary avatar with orbiting 3D rings" />
 
 <br/>
 
-<a href="https://ashishchaudhary.dev"><img src="https://img.shields.io/badge/Portfolio-Visit-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/ashish-kumar-frontenddev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/ashish-x-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://ashishchaudhary.dev"><img src="https://img.shields.io/badge/Portfolio-Visit-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/ashish-kumar-frontenddev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/ashish-x-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ashish-x-dev&label=Profile%20Views&color=7C5CFF&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=ashish-x-dev&label=Profile%20Views&color=7C5CFF&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/ashish-x-dev?label=Followers&style=for-the-badge&color=22D3EE&logo=github&logoColor=white" alt="Followers" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## 👨‍💻 About Me
+<img src="./assets/h-about.svg" width="100%" alt="About Me" />
 
-Hey! I'm **Ashish Chaudhary**, a Software Developer passionate about building modern, scalable and user-friendly web applications.
+Hey! I'm **Ashish Chaudhary**, a Software Developer passionate about building modern, scalable and user-friendly web applications. I turn ideas into real-world digital products through clean code, creative UI and efficient development.
 
-I turn ideas into real-world digital products through clean code, creative UI and efficient development.
+<div align="center">
+  <img src="./assets/terminal-about.svg" width="100%" alt="about.ts: role, stack, interests and what I'm learning" />
+</div>
 
 - 💻 Frontend Developer with full-stack experience
 - ⚛️ Hands-on with **React.js, Next.js, Vue.js, Angular** and **TypeScript**
 - 🔧 Backend with **Node.js, Express.js, PHP/Laravel** and REST APIs
-- 🎨 Interested in modern UI/UX, animations and 3D web experiences
+- 🎨 Into modern UI/UX, animations and 3D web experiences
 - 🚀 Experience in SaaS, E-commerce and Education projects
 - 🌱 Currently improving backend architecture and DSA
 - 🤝 Open to collaboration and exciting opportunities
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## ⚡ Tech Stack
-
-### 🎨 Frontend Frameworks & Languages
+<img src="./assets/h-stack.svg" width="100%" alt="Tech Universe" />
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,nuxt,angular,redux" />
+<img src="./assets/tech-sphere.svg" width="100%" alt="Rotating 3D sphere of the technologies I use" />
+
+<br/><br/>
+
+**🎨 Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,nuxt,angular,redux,threejs&perline=11" alt="Frontend icons" />
+
+**💅 Styling & UI**<br/>
+<img src="https://skillicons.dev/icons?i=tailwind,bootstrap,sass,materialui,figma" alt="Styling icons" />
+
+**🛠️ Backend & Database**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql,firebase" alt="Backend icons" />
+
+**🧰 Tools & Deployment**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,vite,webpack,npm,vercel,netlify,wordpress&perline=11" alt="Tools icons" />
 
 </div>
 
-### 💅 Styling & UI
+<img src="./assets/divider.svg" width="100%" />
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=tailwind,bootstrap,sass,materialui,figma" />
-
-</div>
-
-### 🛠️ Backend & Database
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql,firebase" />
-
-</div>
-
-### 🧰 Tools & Deployment
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,vite,webpack,npm,vercel,netlify,wordpress" />
-
-</div>
-
----
-
-## 🧠 What I Know (Detailed)
+<img src="./assets/h-skills.svg" width="100%" alt="What I Know" />
 
 <details open>
 <summary><b>🎨 Frontend</b></summary>
+<br/>
 
 - **JavaScript:** ES6+, async/await, Promises, closures, DOM, event loop, modules, Fetch/Axios
 - **TypeScript:** types, interfaces, generics, typed props and API responses
@@ -93,6 +79,7 @@ I turn ideas into real-world digital products through clean code, creative UI an
 
 <details open>
 <summary><b>💅 CSS & UI Engineering</b></summary>
+<br/>
 
 - HTML5 semantic markup, accessibility (ARIA, keyboard navigation)
 - CSS3: **Flexbox, Grid**, positioning, variables, pseudo-elements, media queries
@@ -106,6 +93,7 @@ I turn ideas into real-world digital products through clean code, creative UI an
 
 <details open>
 <summary><b>🛠️ Backend</b></summary>
+<br/>
 
 - **Node.js & Express.js:** REST API design, routing, middleware, controllers
 - **Auth & security:** JWT, sessions, bcrypt, CORS, input validation, rate limiting
@@ -119,6 +107,7 @@ I turn ideas into real-world digital products through clean code, creative UI an
 
 <details>
 <summary><b>🧪 Engineering Practices</b></summary>
+<br/>
 
 - Git workflow: branching, PRs, code review, conflict resolution
 - Clean, reusable component architecture
@@ -128,73 +117,89 @@ I turn ideas into real-world digital products through clean code, creative UI an
 
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## 🚀 Featured Projects
-
-| Project | Description | Technology |
-|---|---|---|
-| [3D Helmet Showcase](https://github.com/ashish-x-dev/3dhelmet-showcase) | Interactive 3D web experience | TypeScript |
-| [Home FreshCart](https://github.com/ashish-x-dev/Home-FreshCart) | E-commerce storefront | HTML |
-| [Dashboard Template](https://github.com/ashish-x-dev/dashboard-template) | Dashboard UI | HTML |
-| [Project Main Page](https://github.com/ashish-x-dev/project01-mainpage) | Landing page design | HTML |
-
-### Other Project Experience
-
-- **Autoparts:** E-commerce platform with car parts shopping and repair-service booking
-- **VApps:** Application development and ACL module testing
-- **RaiseBuzz:** Web application development
-- **Bridge2Kare:** Two-sided caregiver marketplace built using Bubble.io
-
----
-
-## 📊 GitHub Statistics
+<img src="./assets/h-projects.svg" width="100%" alt="Featured Projects" />
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashish-x-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=7C5CFF&text_color=FFFFFF&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-x-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=FFFFFF" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=ashish-x-dev&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/ashish-x-dev/3dhelmet-showcase"><img src="./assets/card-helmet.svg" width="49%" alt="3D Helmet Showcase: Interactive 3D web experience (TypeScript)" /></a>
+<a href="https://github.com/ashish-x-dev/Home-FreshCart"><img src="./assets/card-freshcart.svg" width="49%" alt="Home FreshCart: E-commerce storefront (HTML)" /></a>
+<a href="https://github.com/ashish-x-dev/dashboard-template"><img src="./assets/card-dashboard.svg" width="49%" alt="Dashboard Template: Dashboard UI (HTML)" /></a>
+<a href="https://github.com/ashish-x-dev/project01-mainpage"><img src="./assets/card-mainpage.svg" width="49%" alt="Project Main Page: Landing page design (HTML)" /></a>
 
 </div>
 
----
+#### 💼 Other Project Experience
 
-## 📈 Contribution Activity
+| | Project | What I did |
+|:-:|---|---|
+| 🚗 | **Autoparts** | E-commerce platform with car parts shopping and repair-service booking |
+| 📱 | **VApps** | Application development and ACL module testing |
+| 📣 | **RaiseBuzz** | Web application development |
+| 🤝 | **Bridge2Kare** | Two-sided caregiver marketplace built using Bubble.io |
+
+<img src="./assets/divider.svg" width="100%" />
+
+<img src="./assets/h-stats.svg" width="100%" alt="GitHub Stats" />
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ashish-x-dev&bg_color=0D1117&color=FFFFFF&line=7C5CFF&point=22D3EE&area=true&hide_border=true" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details" />
+
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos per language" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive time" />
+
+<img src="https://streak-stats.demolab.com?user=ashish-x-dev&theme=tokyonight&hide_border=true&background=0B0F1A&ring=7C5CFF&fire=22D3EE&currStreakLabel=22D3EE" width="80%" alt="GitHub streak" />
 
 </div>
 
----
-
-## 🎯 Currently Learning
-
-- Node.js & Express.js (advanced)
-- Backend architecture and API design
-- Data Structures & Algorithms
-- System Design fundamentals
-- Scalable full-stack applications
-
----
-
-## 🤝 Let's Connect
+<img src="./assets/h-contrib.svg" width="100%" alt="3D Contribution Skyline" />
 
 <div align="center">
 
-<a href="https://ashishchaudhary.dev"><img src="https://img.shields.io/badge/Portfolio-ashishchaudhary.dev-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/ashish-kumar-frontenddev/"><img src="https://img.shields.io/badge/LinkedIn-Ashish%20Chaudhary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/ashish-x-dev"><img src="https://img.shields.io/badge/GitHub-ashish--x--dev-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashish-x-dev/ashish-x-dev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ashish-x-dev/ashish-x-dev/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/ashish-x-dev/ashish-x-dev/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
+</picture>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
+
+<img src="./assets/h-learning.svg" width="100%" alt="Currently Learning" />
+
+<div align="center">
+
+![Node.js advanced](https://img.shields.io/badge/Node.js%20%26%20Express-Advanced-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Backend architecture](https://img.shields.io/badge/Backend-Architecture%20%26%20API%20Design-7C5CFF?style=for-the-badge&logo=serverless&logoColor=white)
+![DSA](https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-F472B6?style=for-the-badge&logo=leetcode&logoColor=white)
+![System design](https://img.shields.io/badge/System%20Design-Fundamentals-06B6D4?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+![Scalable full stack](https://img.shields.io/badge/Scalable-Full--Stack%20Apps-312E81?style=for-the-badge&logo=stackblitz&logoColor=white)
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
+
+<img src="./assets/h-connect.svg" width="100%" alt="Let's Connect" />
+
+<div align="center">
+
+<a href="https://ashishchaudhary.dev"><img src="https://img.shields.io/badge/Portfolio-ashishchaudhary.dev-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/ashish-kumar-frontenddev/"><img src="https://img.shields.io/badge/LinkedIn-Ashish%20Chaudhary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/ashish-x-dev"><img src="https://img.shields.io/badge/GitHub-ashish--x--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 <br/><br/>
 
-**💡 Build with curiosity. Improve with every commit.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1200&color=7C5CFF&center=true&vCenter=true&width=600&lines=%F0%9F%92%A1+Build+with+curiosity.;%F0%9F%94%81+Improve+with+every+commit." alt="Build with curiosity. Improve with every commit." />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:111827&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:111827&height=120&section=footer" />
 
 </div>
