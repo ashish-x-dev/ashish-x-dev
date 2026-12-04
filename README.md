@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="./assets/hero-3d.svg" width="100%" alt="Ashish Chaudhary, Software Developer: animated 3D banner" />
 
@@ -116,28 +116,6 @@ Hey! I'm **Ashish Chaudhary**, a Software Developer passionate about building mo
 - Agile / Scrum collaboration, working with SaaS and client projects
 
 </details>
-
-<img src="./assets/divider.svg" width="100%" />
-
-<img src="./assets/h-projects.svg" width="100%" alt="Featured Projects" />
-
-<div align="center">
-
-<a href="https://github.com/ashish-x-dev/3dhelmet-showcase"><img src="./assets/card-helmet.svg" width="49%" alt="3D Helmet Showcase: Interactive 3D web experience (TypeScript)" /></a>
-<a href="https://github.com/ashish-x-dev/Home-FreshCart"><img src="./assets/card-freshcart.svg" width="49%" alt="Home FreshCart: E-commerce storefront (HTML)" /></a>
-<a href="https://github.com/ashish-x-dev/dashboard-template"><img src="./assets/card-dashboard.svg" width="49%" alt="Dashboard Template: Dashboard UI (HTML)" /></a>
-<a href="https://github.com/ashish-x-dev/project01-mainpage"><img src="./assets/card-mainpage.svg" width="49%" alt="Project Main Page: Landing page design (HTML)" /></a>
-
-</div>
-
-#### 💼 Other Project Experience
-
-| | Project | What I did |
-|:-:|---|---|
-| 🚗 | **Autoparts** | E-commerce platform with car parts shopping and repair-service booking |
-| 📱 | **VApps** | Application development and ACL module testing |
-| 📣 | **RaiseBuzz** | Web application development |
-| 🤝 | **Bridge2Kare** | Two-sided caregiver marketplace built using Bubble.io |
 
 <img src="./assets/divider.svg" width="100%" />
 
