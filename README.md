@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://ashishchaudhary.dev"><img src="https://img.shields.io/badge/Portfolio-Visit-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://ashishchaudhary.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/ashish-kumar-frontenddev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/ashish-x-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
@@ -170,7 +170,7 @@ Hey! I'm **Ashish Chaudhary**, a Software Developer passionate about building mo
 
 <div align="center">
 
-<a href="https://ashishchaudhary.dev"><img src="https://img.shields.io/badge/Portfolio-ashishchaudhary.dev-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://ashishchaudhary.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ashishchaudhary.dev-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/ashish-kumar-frontenddev/"><img src="https://img.shields.io/badge/LinkedIn-Ashish%20Chaudhary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/ashish-x-dev"><img src="https://img.shields.io/badge/GitHub-ashish--x--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
