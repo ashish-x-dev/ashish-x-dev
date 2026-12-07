@@ -12,7 +12,7 @@
 <a href="https://www.linkedin.com/in/ashish-kumar-frontenddev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/ashish-x-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=ashish-x-dev&label=Profile%20Views&color=7C5CFF&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=ashish-x-dev&label=Profile%20Views&color=7C5CFF&style=for-the-badge&base=900" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/ashish-x-dev?label=Followers&style=for-the-badge&color=22D3EE&logo=github&logoColor=white" alt="Followers" />
 
 </div>
